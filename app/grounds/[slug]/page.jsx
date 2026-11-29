@@ -91,7 +91,8 @@ export default function GroundPage({ params }) {
         <h1 className="detail-title">{g.name}</h1>
         <div className="detail-sub">
           <span className="row-flex" style={{ gap: 6 }}>
-            <MapPin size={15} strokeWidth={2.2} aria-hidden="true" /> {g.city}, {g.governorate}
+            <MapPin size={15} strokeWidth={2.2} aria-hidden="true" />{' '}
+            {g.city === g.governorate ? g.city : `${g.city}, ${g.governorate}`}
           </span>
           <span className="row-flex" style={{ gap: 6 }}>
             <Users size={15} strokeWidth={2.2} aria-hidden="true" /> {g.capacity.toLocaleString('en-GB')} seats

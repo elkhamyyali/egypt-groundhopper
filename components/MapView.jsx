@@ -4,9 +4,10 @@ import { useMemo } from 'react';
 import { MapContainer, TileLayer, CircleMarker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 
+// Fitted to the grounds themselves (Nile valley, Delta, canal cities and the Red Sea coast).
 const EGYPT_BOUNDS = [
-  [22.0, 25.0],
-  [31.7, 36.9],
+  [23.6, 29.2],
+  [31.5, 34.3],
 ];
 
 export default function MapView({ grounds, visited, height }) {
